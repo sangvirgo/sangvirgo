@@ -93,7 +93,7 @@ Working on business applications and internal systems supporting factory operati
 
 ### Software Engineer Intern — MyAloha Technology JSC
 
-**Mar 2026 – Aug 2026** · Ho Chi Minh City, Vietnam
+**Jan 2026 – Aug 2026** · Ho Chi Minh City, Vietnam
 
 Contributed to public-sector digital transformation platforms and citizen-facing applications.
 
